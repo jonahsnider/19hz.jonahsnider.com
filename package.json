@@ -40,7 +40,7 @@
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
 		"tailwind-merge": "3.7.3",
-		"xmlbuilder2": "4.0.3"
+		"xmlbuilder2": "4.1.0"
 	},
 	"devDependencies": {
 		"@astrojs/compiler-rs": "0.5.3",
