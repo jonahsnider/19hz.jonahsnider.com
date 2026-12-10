@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@astrojs/cloudflare':
         specifier: 14.4.10
-        version: 14.4.10(@types/node@26.6.11)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261207.1)(wrangler@4.172.0(@types/node@26.6.11))(yaml@2.9.1)
+        version: 14.4.10(@types/node@26.6.11)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261207.1)(wrangler@4.172.1(@types/node@26.6.11))(yaml@2.9.1)
       '@astrojs/react':
         specifier: 7.1.9
         version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -211,10 +211,10 @@ importers:
         version: 1.4.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@sentry/astro':
         specifier: 11.24.0
-        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.0(@types/node@26.6.11))
+        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.1(@types/node@26.6.11))
       '@sentry/cloudflare':
         specifier: 11.24.0
-        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.0(@types/node@26.6.11))
+        version: 11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.1(@types/node@26.6.11))
       '@sindresorhus/fnv1a':
         specifier: 4.0.0
         version: 4.0.0
@@ -295,8 +295,8 @@ importers:
         specifier: 7.1.0-dev.20261202.1
         version: 7.1.0-dev.20261202.1
       wrangler:
-        specifier: 4.172.0
-        version: 4.172.0(@types/node@26.6.11)
+        specifier: 4.172.1
+        version: 4.172.1(@types/node@26.6.11)
 
 packages:
 
@@ -3019,8 +3019,8 @@ packages:
       kerberos:
         optional: true
 
-  miniflare@5.20261207.0:
-    resolution: {integrity: sha512-3y9//Uy7zv87kvpmaZ1uenv0lpKrohsoYNYo/yHshHwZcdII359NPcnir+9iKGrEm4/2X5e3Coh8EO4ptweXQQ==}
+  miniflare@5.20261207.1:
+    resolution: {integrity: sha512-GnsYrwst8LwY15YjhY5T0+v/cZeLeSwXqlzqjbjluFjhIhuSFnFggaTEb5xBUX5Oa5zd2GZORSOiro114WRXkA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -3646,8 +3646,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.172.0:
-    resolution: {integrity: sha512-H6eeAv+fcnzttejkg9Lovm7HyObVH8YDhrDCfFt1zzHHT7tqRMAER1MyV8uqRnTauCpuYuYG4vY1d4i58ongNA==}
+  wrangler@4.172.1:
+    resolution: {integrity: sha512-SbuDOa55HmlQp1f4WhAMYeswaQUcpdonZ7k1QxduwtP6HV/pve56VqodAiPAkbHEVqV9/ZWZbJI1ZN8CEGdWaQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -3727,16 +3727,16 @@ snapshots:
     transitivePeerDependencies:
       - '@emnapi/runtime'
 
-  '@astrojs/cloudflare@14.4.10(@types/node@26.6.11)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261207.1)(wrangler@4.172.0(@types/node@26.6.11))(yaml@2.9.1)':
+  '@astrojs/cloudflare@14.4.10(@types/node@26.6.11)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(workerd@1.20261207.1)(wrangler@4.172.1(@types/node@26.6.11))(yaml@2.9.1)':
     dependencies:
       '@astrojs/internal-helpers': 0.13.3
       '@astrojs/underscore-redirects': 1.0.5
-      '@cloudflare/vite-plugin': 1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261207.1)(wrangler@4.172.0(@types/node@26.6.11))
+      '@cloudflare/vite-plugin': 1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261207.1)(wrangler@4.172.1(@types/node@26.6.11))
       astro: 7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       piccolore: 0.1.3
       prismjs: 1.30.0
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      wrangler: 4.172.0(@types/node@26.6.11)
+      wrangler: 4.172.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -3983,13 +3983,13 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261207.1
 
-  '@cloudflare/vite-plugin@1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261207.1)(wrangler@4.172.0(@types/node@26.6.11))':
+  '@cloudflare/vite-plugin@1.70.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261207.1)(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261207.1)
       miniflare: 5.20261123.1-beta(@types/node@26.6.11)
       unenv: 2.0.0-rc.24
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      wrangler: 4.172.0(@types/node@26.6.11)
+      wrangler: 4.172.1(@types/node@26.6.11)
       ws: 8.22.0
     transitivePeerDependencies:
       - '@types/node'
@@ -5012,11 +5012,11 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@sentry/astro@11.24.0(@cloudflare/workers-types@5.20261207.1)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.0(@types/node@26.6.11))':
+  '@sentry/astro@11.24.0(@cloudflare/workers-types@5.20261207.1)(astro@7.4.14(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@sentry/browser': 11.24.0
       '@sentry/bundler-plugins': 11.24.0
-      '@sentry/cloudflare': 11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.0(@types/node@26.6.11))
+      '@sentry/cloudflare': 11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.1(@types/node@26.6.11))
       '@sentry/conventions': 0.37.0
       '@sentry/core': 11.24.0
       '@sentry/node': 11.24.0
@@ -5053,7 +5053,7 @@ snapshots:
       oxc-parser: 0.152.0
       sentry: 0.50.0
 
-  '@sentry/cloudflare@11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.0(@types/node@26.6.11))':
+  '@sentry/cloudflare@11.24.0(@cloudflare/workers-types@5.20261207.1)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(wrangler@4.172.1(@types/node@26.6.11))':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@sentry/bundler-plugins': 11.24.0
@@ -5065,7 +5065,7 @@ snapshots:
     optionalDependencies:
       '@cloudflare/workers-types': 5.20261207.1
       vite: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      wrangler: 4.172.0(@types/node@26.6.11)
+      wrangler: 4.172.1(@types/node@26.6.11)
     transitivePeerDependencies:
       - rollup
       - webpack
@@ -6025,7 +6025,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  miniflare@5.20261207.0(@types/node@26.6.11):
+  miniflare@5.20261207.1(@types/node@26.6.11):
     dependencies:
       '@cloudflare/workers-types': 5.20261207.1
       '@cspotcode/source-map-support': 0.8.1
@@ -6661,7 +6661,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261207.1
       '@cloudflare/workerd-windows-64': 1.20261207.1
 
-  wrangler@4.172.0(@types/node@26.6.11):
+  wrangler@4.172.1(@types/node@26.6.11):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261207.1)
@@ -6672,7 +6672,7 @@ snapshots:
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261207.0(@types/node@26.6.11)
+      miniflare: 5.20261207.1(@types/node@26.6.11)
       path-to-regexp: 6.3.0
       undici: 7.30.2
       unenv: 2.0.0-rc.24
