@@ -43,7 +43,7 @@
 		"xmlbuilder2": "4.1.0"
 	},
 	"devDependencies": {
-		"@astrojs/compiler-rs": "0.5.3",
+		"@astrojs/compiler-rs": "0.6.0",
 		"@astrojs/ts-content-mapper": "0.2.1",
 		"@tailwindcss/vite": "4.3.5",
 		"@types/node": "26.6.12",
