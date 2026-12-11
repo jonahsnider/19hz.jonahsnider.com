@@ -255,8 +255,8 @@ importers:
         specifier: 3.7.3
         version: 3.7.3
       xmlbuilder2:
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 5.1.1
+        version: 5.1.1
     devDependencies:
       '@astrojs/compiler-rs':
         specifier: 0.5.3
@@ -1090,21 +1090,21 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
-  '@oozcitak/dom@3.0.1':
-    resolution: {integrity: sha512-ycdCiL6+/vHdf8RD1JuWuPdIVzOiWXsWL/KUiBsadfxURZZAa3iIplYc4AXryDnzl3WCRm1z+ulfJ+PgdTcOXQ==}
-    engines: {node: '>=20.0'}
+  '@oozcitak/dom@5.2.1':
+    resolution: {integrity: sha512-r4kcFzwszxE8fJBnryNaIwglqVicBGzF71QcXiScSCL4EQhBdU0avOnncFFESyKHsBIgl0LwSmi/COK3wXTdPg==}
+    engines: {node: '>=22.0'}
 
-  '@oozcitak/infra@3.0.1':
-    resolution: {integrity: sha512-HymARIbg4MB3TZKmeT+DX3x4n6lPwAd6gjm1P0u3w05gteaaZCROk8N6hq7efW/jwfT33PDsWqi4oALw7WCaxQ==}
-    engines: {node: '>=20.0'}
+  '@oozcitak/infra@4.0.0':
+    resolution: {integrity: sha512-xf/RoZybE6vEsgrydGDl4aQAPJs3H1KwaSjxQgmE8RlG98MITutgshmRZjBj8SQSKiVjcP08+ME38Da69xCh0Q==}
+    engines: {node: '>=22.0'}
 
-  '@oozcitak/url@4.0.1':
-    resolution: {integrity: sha512-vHex0ZGYDDDgs708VE7zj2EK3q0iDiCsmpVwa4F7KlL/sQP+EYQX+ExdM7A6o1mHyGOKdCcvc2bj8BV2M01Jjw==}
-    engines: {node: '>=20.0'}
+  '@oozcitak/url@5.0.0':
+    resolution: {integrity: sha512-UikMp1+299NXI8i5a2UdvvExxdBhxqlj3gIN85/2Mc07CvjKVLso3ccXUftS8ZqcEdAZswi7RAVti09WW7spZA==}
+    engines: {node: '>=22.0'}
 
-  '@oozcitak/util@11.0.3':
-    resolution: {integrity: sha512-nxY0IuSe1WK4Ag5wGx1+fZBQyV2auhuL6ffac97QezSsGHe72T17d84mCXtxguu2eKRR9B8xXt2wp9uiziZMVw==}
-    engines: {node: '>=20.0'}
+  '@oozcitak/util@12.0.0':
+    resolution: {integrity: sha512-DuAesQc8X0LtEiKF6/rOozub1GZtV8Ml5rQ37TjwpnZHSYKMkIGonZZgCBMGWAxyxbGvtoaTMGmWhqUnqe1tsQ==}
+    engines: {node: '>=22.0'}
 
   '@opentelemetry/api@1.9.1':
     resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
@@ -3759,9 +3759,9 @@ packages:
       utf-8-validate:
         optional: true
 
-  xmlbuilder2@4.1.0:
-    resolution: {integrity: sha512-WnISm7eVpHIEssC9zcuY95mFCReeYARaT3Y0kvhyWaJXtTQzcQaOoCQeM4egqabkAPMWnxyCtiidMIaZubBLzQ==}
-    engines: {node: '>=20.0'}
+  xmlbuilder2@5.1.1:
+    resolution: {integrity: sha512-iJhvJvZayEJwF+LHzEIfRlnJ7o3LoU3kSYivS5yBXMsK4UZQagrk6sY77l74Nv3q9PXR98dHMeGadASyd++P7A==}
+    engines: {node: '>=22.0'}
 
   xxhash-wasm@1.1.0:
     resolution: {integrity: sha512-147y/6YNh+tlp6nd/2pWq38i9h6mz/EuQ6njIrmW8D1BS5nCqs0P6DG+m6zTGnNz5I+uhZ0SHxBs9BsPrwcKDA==}
@@ -4472,22 +4472,22 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@oozcitak/dom@3.0.1':
+  '@oozcitak/dom@5.2.1':
     dependencies:
-      '@oozcitak/infra': 3.0.1
-      '@oozcitak/url': 4.0.1
-      '@oozcitak/util': 11.0.3
+      '@oozcitak/infra': 4.0.0
+      '@oozcitak/url': 5.0.0
+      '@oozcitak/util': 12.0.0
 
-  '@oozcitak/infra@3.0.1':
+  '@oozcitak/infra@4.0.0':
     dependencies:
-      '@oozcitak/util': 11.0.3
+      '@oozcitak/util': 12.0.0
 
-  '@oozcitak/url@4.0.1':
+  '@oozcitak/url@5.0.0':
     dependencies:
-      '@oozcitak/infra': 3.0.1
-      '@oozcitak/util': 11.0.3
+      '@oozcitak/infra': 4.0.0
+      '@oozcitak/util': 12.0.0
 
-  '@oozcitak/util@11.0.3': {}
+  '@oozcitak/util@12.0.0': {}
 
   '@opentelemetry/api@1.9.1': {}
 
@@ -6834,12 +6834,12 @@ snapshots:
 
   ws@8.23.1: {}
 
-  xmlbuilder2@4.1.0:
+  xmlbuilder2@5.1.1:
     dependencies:
-      '@oozcitak/dom': 3.0.1
-      '@oozcitak/infra': 3.0.1
-      '@oozcitak/url': 4.0.1
-      '@oozcitak/util': 11.0.3
+      '@oozcitak/dom': 5.2.1
+      '@oozcitak/infra': 4.0.0
+      '@oozcitak/url': 5.0.0
+      '@oozcitak/util': 12.0.0
       js-yaml: 4.3.2
 
   xxhash-wasm@1.1.0: {}
