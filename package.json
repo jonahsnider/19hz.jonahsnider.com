@@ -47,7 +47,7 @@
 		"@astrojs/ts-content-mapper": "0.2.1",
 		"@tailwindcss/vite": "4.3.5",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"knip": "6.56.0",
 		"oxfmt": "0.83.0",
