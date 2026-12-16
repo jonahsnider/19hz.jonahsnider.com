@@ -108,3 +108,15 @@ await test('parses dates in different timezones', () => {
 		},
 	});
 });
+
+await test('infers the end date from weekday labels', () => {
+	assertTestCase({
+		input: 'Fri: Jun 4, 2027 (Fri: 7pm-Sun: 8am)',
+		region: 'LosAngeles',
+		expected: {
+			timezone: 'America/Los_Angeles',
+			start: '6/4/2027, 7:00:00 PM',
+			end: '6/6/2027, 8:00:00 AM',
+		},
+	});
+});

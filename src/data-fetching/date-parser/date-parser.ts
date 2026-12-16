@@ -14,7 +14,7 @@ export function parseEventDate(
 			start: Date;
 			end: Date | undefined;
 	  } {
-	const identified = identifyDateFormat(rawDate);
+	const identified = identifyDateFormat(rawDate, now);
 
 	if (!identified) {
 		Sentry.captureException(new RangeError(`Unable to normalize event date: ${rawDate}`));
