@@ -34,6 +34,7 @@ export function parseEventDate(
 	return {
 		raw: rawDate,
 		start: parsed.start.date(),
-		end: parsed.end?.date(),
+		// Chrono copies the start time when only the end date is given.
+		end: parsed.end?.isCertain('hour') ? parsed.end.date() : undefined,
 	};
 }

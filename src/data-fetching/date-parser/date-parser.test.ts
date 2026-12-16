@@ -55,6 +55,17 @@ await test('parses dates without end time', () => {
 	});
 });
 
+await test('parses multiple dates without an end time', () => {
+	assertTestCase({
+		input: 'Fri: Oct 2-Sun: Oct 3, 2027 (1pm)',
+		region: 'LosAngeles',
+		expected: {
+			timezone: 'America/Los_Angeles',
+			start: '10/2/2027, 1:00:00 PM',
+		},
+	});
+});
+
 await test('parses multiple dates', () => {
 	assertTestCase({
 		input: 'Fri: Oct 25-Sun: Oct 27 (Fri: 6pm-Sun: 1am)',

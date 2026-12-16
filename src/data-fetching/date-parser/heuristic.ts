@@ -11,9 +11,12 @@ const SINGLE_DAY_START_TIME_REGEX =
  */
 const SINGLE_DAY_START_END_TIME_REGEX =
 	/^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): (?<date>(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?:, \d{4})?) \((?<startTime>\d{1,2}(?::\d{2})?[ap]m)-(?<endTime>\d{1,2}(?::\d{2})?[ap]m)\)$/i;
-/** Fri: Oct 25-Sun: Oct 27 (Fri: 6pm-Sun: 1am) */
-const MULTI_DAY_START_END_TIME_REGEX =
-	/^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): (?<startDate>(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?:, \d{4})?)-(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): (?<endDate>(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?:, \d{4})?) \((?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): )?(?<startTime>\d{1,2}(?::\d{2})?[ap]m)-(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): )?(?<endTime>\d{1,2}(?::\d{2})?[ap]m)\)$/i;
+/**
+ * Fri: Oct 25-Sun: Oct 27 (Fri: 6pm-Sun: 1am)
+ * Fri: Oct 2-Sun: Oct 3, 2027 (1pm)
+ */
+const MULTI_DAY_REGEX =
+	/^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): (?<startDate>(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?:, \d{4})?)-(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): (?<endDate>(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}(?:, \d{4})?) \((?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): )?(?<startTime>\d{1,2}(?::\d{2})?[ap]m)(?:-(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun): )?(?<endTime>\d{1,2}(?::\d{2})?[ap]m))?\)$/i;
 
 export function identifyDateFormat(dateString: string): string | undefined {
 	const singleDayMatched = SINGLE_DAY_START_TIME_REGEX.exec(dateString);
@@ -38,14 +41,16 @@ export function identifyDateFormat(dateString: string): string | undefined {
 		return `${singleDayEndTimeMatched.groups.date} ${singleDayEndTimeMatched.groups.startTime} - ${singleDayEndTimeMatched.groups.endTime}`;
 	}
 
-	const multiDayMatched = MULTI_DAY_START_END_TIME_REGEX.exec(dateString);
+	const multiDayMatched = MULTI_DAY_REGEX.exec(dateString);
 
 	if (multiDayMatched) {
 		if (!multiDayMatched.groups) {
 			throw new TypeError(`No named capturing groups were extracted from multi day date string: ${dateString}`);
 		}
 
-		return `${multiDayMatched.groups.startDate} ${multiDayMatched.groups.startTime} - ${multiDayMatched.groups.endDate} ${multiDayMatched.groups.endTime}`;
+		const { startDate, startTime, endDate, endTime } = multiDayMatched.groups;
+		const range = `${startDate} ${startTime} - ${endDate}`;
+		return endTime ? `${range} ${endTime}` : range;
 	}
 
 	return undefined;
