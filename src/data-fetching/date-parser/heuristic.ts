@@ -64,12 +64,21 @@ export function identifyDateFormat(dateString: string, now?: Date): string | und
 	const multiDayMatched = MULTI_DAY_REGEX.exec(dateString);
 
 	if (multiDayMatched) {
-		if (!multiDayMatched.groups) {
+		if (!multiDayMatched.groups?.startDate || !multiDayMatched.groups.endDate) {
 			throw new TypeError(`No named capturing groups were extracted from multi day date string: ${dateString}`);
 		}
 
 		const { startDate, startTime, endDate, endTime } = multiDayMatched.groups;
-		const range = `${startDate} ${startTime} - ${endDate}`;
+		// Chrono can assign the end year to both dates across New Year's.
+		let start = startDate;
+		if (!startDate.includes(',') && endDate.includes(',')) {
+			const end = parse(endDate, 'MMM d, yyyy', now ?? new Date());
+			if (parse(startDate, 'MMM d', end) > end) {
+				start = `${startDate}, ${end.getFullYear() - 1}`;
+			}
+		}
+
+		const range = `${start} ${startTime} - ${endDate}`;
 		return endTime ? `${range} ${endTime}` : range;
 	}
 

@@ -120,3 +120,12 @@ await test('infers the end date from weekday labels', () => {
 		},
 	});
 });
+
+await test('uses the previous year when only the January end date has a year', () => {
+	const now = new Date('2026-12-16');
+	for (const time of ['7pm', '7pm-1am']) {
+		const event = parseEventDate(`Thu: Dec 31-Fri: Jan 1, 2027 (${time})`, 'LosAngeles', now);
+		assert.equal(event?.start.toISOString(), '2027-01-01T03:00:00.000Z');
+		assert.equal(event?.end?.toISOString(), time === '7pm' ? undefined : '2027-01-01T09:00:00.000Z');
+	}
+});
