@@ -23,6 +23,7 @@ npm-debug.log*
 .env*
 
 # cloudflare
+/.cloudflare/
 /.wrangler/
 
 # typescript

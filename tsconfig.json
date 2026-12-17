@@ -12,6 +12,6 @@
 			"extensions": [".astro"]
 		}
 	],
-	"include": [".astro/types.d.ts", "**/*"],
+	"include": [".cloudflare/types/index.d.ts", ".astro/types.d.ts", "**/*"],
 	"exclude": ["dist"]
 }

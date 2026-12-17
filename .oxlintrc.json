@@ -7,6 +7,5 @@
 	"categories": {
 		"correctness": "error",
 		"perf": "error"
-	},
-	"ignorePatterns": ["worker-configuration.d.ts"]
+	}
 }

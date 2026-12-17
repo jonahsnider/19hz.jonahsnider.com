@@ -3,6 +3,3 @@ allowBuilds:
   esbuild: true
   workerd: true
 enableGlobalVirtualStore: false
-minimumReleaseAgeExclude:
-  - miniflare@5.20260911.1-alpha
-  - wrangler@4.131.2

@@ -1,6 +1,7 @@
 import type { KnipConfig } from 'knip';
 
 const config: KnipConfig = {
+	entry: ['cloudflare.config.ts'],
 	// Preserve the exports of copied shadcn/ui components.
 	ignore: ['src/components/ui/**'],
 	ignoreDependencies: [

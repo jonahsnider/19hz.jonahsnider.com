@@ -5,12 +5,12 @@
 	"type": "module",
 	"scripts": {
 		"build": "astro sync && tsc --noEmit --runExternalCode && astro build",
-		"deploy": "pnpm build && wrangler deploy",
+		"deploy": "pnpm build && cf deploy --prebuilt",
 		"dev": "astro dev",
-		"generate-types": "wrangler types",
+		"generate-types": "cf workers types",
 		"lint": "oxlint",
 		"lint:fix": "oxlint --fix",
-		"preview": "pnpm build && wrangler dev",
+		"preview": "pnpm build && astro preview",
 		"test": "node --test 'src/**/*.test.ts'",
 		"format": "oxfmt --check",
 		"format:fix": "oxfmt",
@@ -49,13 +49,13 @@
 		"@types/node": "26.6.12",
 		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
+		"cf": "1.1.0",
 		"knip": "6.56.2",
 		"oxfmt": "0.83.0",
 		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"tailwindcss": "4.3.5",
-		"typescript": "7.1.0-dev.20261202.1",
-		"wrangler": "4.175.0"
+		"typescript": "7.1.0-dev.20261202.1"
 	},
 	"devEngines": {
 		"runtime": {
