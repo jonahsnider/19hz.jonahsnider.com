@@ -120,13 +120,11 @@ function hashEvent(eventListing: EventListing): string {
 	// Event dates obviously aren't unique, since multiple events can happen on the same day
 	// So, we use the full event event title + venue along with the date to create a unique, stable ID for the event
 
-	return (
-		fnv1a(
-			eventListing.title.content + eventListing.date.raw + eventListing.venue,
-			// If this has collisions, we can increase the size of the hash
-			{ size: 64 },
-		)
-			// Use all alphanumeric characters to keep GUIDs short
-			.toString(36)
-	);
+	return fnv1a(
+		eventListing.title.content + eventListing.date.raw + eventListing.venue,
+		// If this has collisions, we can increase the size of the hash
+		{ size: 64 },
+	)
+		// Use all alphanumeric characters to keep GUIDs short
+		.toString(36);
 }
