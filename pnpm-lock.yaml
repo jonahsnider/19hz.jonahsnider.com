@@ -255,8 +255,8 @@ importers:
         specifier: 3.7.3
         version: 3.7.3
       xmlbuilder2:
-        specifier: 5.1.4
-        version: 5.1.4
+        specifier: 5.1.5
+        version: 5.1.5
     devDependencies:
       '@astrojs/compiler-rs':
         specifier: 0.6.0
@@ -820,8 +820,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
-  '@oozcitak/dom@5.2.1':
-    resolution: {integrity: sha512-r4kcFzwszxE8fJBnryNaIwglqVicBGzF71QcXiScSCL4EQhBdU0avOnncFFESyKHsBIgl0LwSmi/COK3wXTdPg==}
+  '@oozcitak/dom@5.2.2':
+    resolution: {integrity: sha512-4ylxpMSrBXEOqLCmzVyIb0pLtRf/n1S6lvvPlDbEWHhdDkbfUb7RVFutGJ2nHXlJzGaX4fy/7OIZwzVGv4sl9w==}
     engines: {node: '>=22.0'}
 
   '@oozcitak/infra@4.0.0':
@@ -3515,8 +3515,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  xmlbuilder2@5.1.4:
-    resolution: {integrity: sha512-hq3wb8la1ZzZT4ZTSDDPBKChAYHFIaSVbj14DtDN8Bh68S6ZrZcvAByV+3FJgoZoVg4qLDOp/r9vKA3sNEmigQ==}
+  xmlbuilder2@5.1.5:
+    resolution: {integrity: sha512-n1icClYpYm10HtcfWWgH0yV0KuwaaL5frluMCNakwqID+AnjzuVUMA07uIbNu7/X+WKHU+OCKm7a2RQzYpwh0g==}
     engines: {node: '>=22.0'}
 
   xxhash-wasm@1.1.0:
@@ -4070,7 +4070,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@oozcitak/dom@5.2.1':
+  '@oozcitak/dom@5.2.2':
     dependencies:
       '@oozcitak/infra': 4.0.0
       '@oozcitak/url': 5.0.0
@@ -6397,9 +6397,9 @@ snapshots:
 
   ws@8.23.1: {}
 
-  xmlbuilder2@5.1.4:
+  xmlbuilder2@5.1.5:
     dependencies:
-      '@oozcitak/dom': 5.2.1
+      '@oozcitak/dom': 5.2.2
       '@oozcitak/infra': 4.0.0
       '@oozcitak/url': 5.0.0
       '@oozcitak/util': 12.0.0
